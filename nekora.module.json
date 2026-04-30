@@ -1,0 +1,12 @@
+{
+  "id": "nekora.image",
+  "name": "NekoraImage",
+  "version": "0.1.0",
+  "description": "Image conversion, editing, optimization, and metadata toolkit.",
+  "entry": "nekora_image.module:create_module",
+  "author": "Nekora",
+  "runtime": "python",
+  "min_nekora_version": "0.1.0",
+  "permissions": [],
+  "tools": ["image.convert", "image.resize", "image.optimize", "image.metadata"]
+}
